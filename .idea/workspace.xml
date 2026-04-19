@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="Delaer Managmnet System:jar" />
+    </artifacts-to-build>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2816564a-1086-4967-a279-8be68c79cb6c" name="Changes" comment="Employee Completed" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">
+    <option name="selectedUrlAndAccountId">
+      <UrlAndAccount>
+        <option name="accountId" value="8879a245-fb8a-41ee-b1b9-55225d0d33f1" />
+        <option name="url" value="https://github.com/umeraamir69/JAVA-DMS.git" />
+      </UrlAndAccount>
+    </option>
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/CarDealerManagementSystem.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../../../Downloads/Dealer-Managment-System-Java-main/Dealer-Managment-System-Java-main/src/CarDealerManagementSystem.java" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="2QZLFDDch2G2w5e1jdRjTW4HzTY" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;17&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/umeraamir/IdeaProjects/Delaer Managmnet System&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Artifacts&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;sqlserver.localdb&quot;,
+      &quot;sqlserver&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.CarDealerManagementSystem">
+    <configuration name="AddEmployeeGUI" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="AddEmployeeGUI" />
+      <module name="Delaer Managmnet System" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CarDealerManagementSystem" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="CarDealerManagementSystem" />
+      <module name="Delaer Managmnet System" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CarRecordGUI" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="CarRecordGUI" />
+      <module name="Delaer Managmnet System" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EmployeeTableGUI" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="EmployeeTableGUI" />
+      <module name="Delaer Managmnet System" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ViewCarPanel" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ViewCarPanel" />
+      <module name="Delaer Managmnet System" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.CarDealerManagementSystem" />
+        <item itemvalue="Application.CarRecordGUI" />
+        <item itemvalue="Application.EmployeeTableGUI" />
+        <item itemvalue="Application.AddEmployeeGUI" />
+        <item itemvalue="Application.ViewCarPanel" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2816564a-1086-4967-a279-8be68c79cb6c" name="Changes" comment="" />
+      <created>1685556052029</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1685556052029</updated>
+      <workItem from="1685556053290" duration="15318000" />
+      <workItem from="1685602454475" duration="1891000" />
+      <workItem from="1685605168090" duration="9391000" />
+      <workItem from="1685617552390" duration="10305000" />
+      <workItem from="1685688491706" duration="15013000" />
+      <workItem from="1685739092610" duration="1046000" />
+      <workItem from="1685740263183" duration="457000" />
+      <workItem from="1685740728572" duration="28000" />
+      <workItem from="1685741301461" duration="3974000" />
+      <workItem from="1685775306013" duration="1765000" />
+      <workItem from="1685813775177" duration="645000" />
+      <workItem from="1685814427667" duration="8000" />
+      <workItem from="1685953006667" duration="123000" />
+      <workItem from="1701438496899" duration="77000" />
+      <workItem from="1701438612531" duration="40000" />
+      <workItem from="1702143922613" duration="5515000" />
+      <workItem from="1702648630611" duration="58000" />
+      <workItem from="1702719995879" duration="578000" />
+      <workItem from="1702812891622" duration="161000" />
+      <workItem from="1702886655005" duration="740000" />
+      <workItem from="1702906234388" duration="8993000" />
+      <workItem from="1703013829655" duration="9917000" />
+      <workItem from="1703251934226" duration="31000" />
+      <workItem from="1703493626472" duration="121000" />
+      <workItem from="1703671195153" duration="9752000" />
+      <workItem from="1703700931359" duration="83000" />
+      <workItem from="1703738767690" duration="2358000" />
+      <workItem from="1703775419250" duration="75000" />
+      <workItem from="1703775907455" duration="235000" />
+      <workItem from="1704114054480" duration="614000" />
+      <workItem from="1719168876099" duration="1231000" />
+      <workItem from="1734867011359" duration="121000" />
+      <workItem from="1745351738221" duration="348000" />
+    </task>
+    <task id="LOCAL-00001" summary="first commit">
+      <created>1685606974205</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1685606974205</updated>
+    </task>
+    <task id="LOCAL-00002" summary="first commit">
+      <created>1685613730889</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1685613730889</updated>
+    </task>
+    <task id="LOCAL-00003" summary="employee adding gui">
+      <created>1685617020168</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1685617020168</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Employee Completed">
+      <created>1685621025623</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1685621025623</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Employee Completed">
+      <created>1685621299835</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1685621299835</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="first commit" />
+    <MESSAGE value="employee adding gui" />
+    <MESSAGE value="Employee Completed" />
+    <option name="LAST_COMMIT_MESSAGE" value="Employee Completed" />
+  </component>
+</project>
